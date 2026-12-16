@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 $me = [
     'name'   => 'Đặng Đức Thái',
-    'class'  => 'CNTTD2025B.',
+    'class'  => 'CNTTD2025B',
     'school' => 'HNMU',
     'intro'  => 'Sinh viên năm 2, đang học Lập trình Web với PHP và MySQL.',
 ];
@@ -11,7 +11,6 @@ $skills = ['HTML/CSS', 'PHP', 'MySQL', 'Git/GitHub', 'Python'];
 $projects = [
     ['name' => 'StudentHub', 'desc' => 'Dự án lập trình web nhóm: quản lý khóa học và đăng ký học phần (PHP, MySQL).',
      'link' => 'https://github.com/dangducthai/studenthub'],
-    ['name' => '......', 'desc' => '......', 'link' => ''],
 ];
 
 function e(string $v): string { return htmlspecialchars($v, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
