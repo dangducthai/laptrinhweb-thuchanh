@@ -1,0 +1,4 @@
+# không cho chạy file PHP trong thư mục ảnh
+<FilesMatch "\.(php|phtml|phar)$">
+    Require all denied
+</FilesMatch>
